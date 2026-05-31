@@ -1,6 +1,8 @@
 import pytesseract
 from PIL import Image, ImageFilter, ImageEnhance
 
+pytesseract.pytesseract.tesseract_cmd = r'C:\Program Files\Tesseract-OCR\tesseract.exe'
+
 
 def normal_extract(image_path):
     # Load the image
